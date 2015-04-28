@@ -1,4 +1,4 @@
-**Simple way to operate with LVM (all size values are in byte)**  
+**Simple way to operate with LVM (all size values are in bytes)**  
 ```python
 #!/usr/bin/python3
 from py3tools.lvm_class import LvmClass
