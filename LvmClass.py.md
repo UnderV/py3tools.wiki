@@ -1,4 +1,3 @@
-## LvmClass example:
 ```python
 #!/usr/bin/python3
 from py3tools.lvm_class import LvmClass
