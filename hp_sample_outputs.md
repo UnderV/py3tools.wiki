@@ -1,4 +1,3 @@
-Sample outputs from HP servers:  
 #FAN:  
 hplog -f
 ```
