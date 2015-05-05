@@ -1,4 +1,4 @@
-Sample outputs:
+Sample outputs:  
 **DL380 G4**
 ```
 ID     TYPE        LOCATION      STATUS  REDUNDANT FAN SPEED
