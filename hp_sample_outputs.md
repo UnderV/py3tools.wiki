@@ -6,7 +6,7 @@ ID     TYPE        LOCATION      STATUS  REDUNDANT FAN SPEED
 ```  
 **Possible values**  
 STATUS -> Normal, Absent or Failed  
-SPEEED -> Normal, Low or High  
+SPEEED -> Normal, Low, High or Unknown  
 
 **ML350 G6 (hplog -t)**
 ```
