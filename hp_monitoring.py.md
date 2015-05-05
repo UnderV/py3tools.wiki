@@ -35,6 +35,12 @@ ID     TYPE        LOCATION      STATUS  REDUNDANT FAN SPEED
  3  Var. Speed   System Board    Normal     Yes     Normal   ( 21)
  4  Var. Speed   System Board    Normal     Yes     Normal   ( 21)
 ```  
+**ML350 G6 (hplog -p)**
+```
+ID     TYPE        LOCATION      STATUS  REDUNDANT
+ 1  Standard     Pwr. Supply Bay Normal     Yes
+ 2  Standard     Pwr. Supply Bay Normal     Yes
+```  
 **DL385 G6 (hplog -t)**
 ```
 ID     TYPE        LOCATION      STATUS    CURRENT  THRESHOLD
