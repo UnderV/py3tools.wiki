@@ -7,8 +7,9 @@ ID     TYPE        LOCATION      STATUS  REDUNDANT FAN SPEED
 **Possible values:**  
 STATUS -> Normal, Absent or Failed  
 SPEED -> Normal, Low, High or Unknown  
-REDUNDANT -> Yes, No or N/A
+REDUNDANT -> Yes, No or N/A  
 
+======
 **ML350 G6 (hplog -t)**
 ```
 ID     TYPE        LOCATION      STATUS    CURRENT  THRESHOLD
