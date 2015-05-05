@@ -9,6 +9,7 @@ STATUS -> Normal, Absent or Failed
 REDUNDANT -> Yes, No or N/A  
 FAN -> Normal, Low, High or Unknown  
 
+======
 **Tepmerature:**
 ```
 ID     TYPE        LOCATION      STATUS    CURRENT  THRESHOLD
