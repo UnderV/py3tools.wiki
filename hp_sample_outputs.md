@@ -1,5 +1,5 @@
 Sample outputs from HP servers:  
-**FANS:**
+**FAN:**
 ```
 ID     TYPE        LOCATION      STATUS  REDUNDANT FAN SPEED
  1  Var. Speed   System Board    Normal     Yes     Normal   ( 21)  
@@ -9,6 +9,14 @@ STATUS -> Normal, Absent or Failed
 REDUNDANT -> Yes, No or N/A  
 FAN -> Normal, Low, High or Unknown  
 
+**Tepmerature:**
+```
+ID     TYPE        LOCATION      STATUS    CURRENT  THRESHOLD
+ 1  Basic Sensor Processor Zone  Normal    89F/ 32C 145F/ 63C  
+```  
+**Possible values:**  
+STATUS -> Normal, Absent or Failed  
+ 
 ======
 **ML350 G6 (hplog -t)**
 ```
