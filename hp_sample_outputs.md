@@ -15,7 +15,7 @@ ID     TYPE        LOCATION      STATUS    CURRENT  THRESHOLD
  1  Basic Sensor Processor Zone  Normal    89F/ 32C 145F/ 63C  
 ```  
 **Possible values:**  
-STATUS -> Normal, Absent or Failed  
+STATUS -> Normal or Failed  
  
 ======
 **ML350 G6 (hplog -t)**
