@@ -1,5 +1,5 @@
 Sample outputs from HP servers:  
-**FAN:**
+*FAN:*
 ```
 ID     TYPE        LOCATION      STATUS  REDUNDANT FAN SPEED
  1  Var. Speed   System Board    Normal     Yes     Normal   ( 21)  
