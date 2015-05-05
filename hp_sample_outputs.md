@@ -4,7 +4,7 @@ Sample outputs from HP servers:
 ID     TYPE        LOCATION      STATUS  REDUNDANT FAN SPEED
  1  Var. Speed   System Board    Normal     Yes     Normal   ( 21)  
 ```  
-**Possible values**  
+**Possible values:**  
 STATUS -> Normal, Absent or Failed  
 SPEED -> Normal, Low, High or Unknown  
 REDUNDANT -> Yes, No or N/A
