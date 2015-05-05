@@ -11,6 +11,16 @@ ID     TYPE        LOCATION      STATUS    CURRENT  THRESHOLD
  7  Basic Sensor Ambient         Normal    64F/ 18C 104F/ 40C
  8  Basic Sensor I/O Zone        Normal    82F/ 28C 145F/ 63C
 ```  
+**DL385 G6 (hplog -f)**
+```
+ID     TYPE        LOCATION      STATUS  REDUNDANT FAN SPEED
+ 1  Var. Speed   System Board    Normal     Yes     Normal   ( 25)
+ 2  Var. Speed   System Board    Normal     Yes     Normal   ( 25)
+ 3  Var. Speed   System Board    Normal     Yes     Normal   ( 47)
+ 4  Var. Speed   System Board    Normal     Yes     Normal   ( 47)
+ 5  Basic Fan    System Board    Absent     N/A     Unknown
+ 6  Basic Fan    System Board    Absent     N/A     Unknown
+```  
 **DL380 G4 (hplog -t)**
 ```
 ID     TYPE        LOCATION      STATUS    CURRENT  THRESHOLD
