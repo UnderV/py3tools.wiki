@@ -1,4 +1,16 @@
 Sample outputs:  
+**DL385 G6 (hplog -t)**
+```
+ID     TYPE        LOCATION      STATUS    CURRENT  THRESHOLD
+ 1  Basic Sensor Processor Zone  Normal    89F/ 32C 145F/ 63C
+ 2  Basic Sensor CPU (1)         Normal    78F/ 26C 203F/ 95C
+ 3  Basic Sensor CPU (2)         Normal   ---F/---C 203F/ 95C
+ 4  Basic Sensor System Board    Normal    93F/ 34C 158F/ 70C
+ 5  Basic Sensor Memory Board    Normal    89F/ 32C 158F/ 70C
+ 6  Basic Sensor Memory Board    Normal    93F/ 34C 158F/ 70C
+ 7  Basic Sensor Ambient         Normal    64F/ 18C 104F/ 40C
+ 8  Basic Sensor I/O Zone        Normal    82F/ 28C 145F/ 63C
+```  
 **DL380 G4 (hplog -t)**
 ```
 ID     TYPE        LOCATION      STATUS    CURRENT  THRESHOLD
