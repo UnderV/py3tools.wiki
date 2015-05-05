@@ -1,4 +1,4 @@
-Sample outputs:  
+Sample outputs from HP servers:  
 **ML350 G6 (hplog -t)**
 ```
 ID     TYPE        LOCATION      STATUS    CURRENT  THRESHOLD
