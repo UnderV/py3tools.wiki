@@ -1,4 +1,8 @@
 Sample outputs from HP servers:  
+FANS:  
+ID     TYPE        LOCATION      STATUS  REDUNDANT FAN SPEED
+ 1  Var. Speed   System Board    Normal     Yes     Normal   ( 21)  
+
 **ML350 G6 (hplog -t)**
 ```
 ID     TYPE        LOCATION      STATUS    CURRENT  THRESHOLD
