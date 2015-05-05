@@ -41,6 +41,32 @@ ID     TYPE        LOCATION      STATUS  REDUNDANT
  1  Standard     Pwr. Supply Bay Normal     Yes
  2  Standard     Pwr. Supply Bay Normal     Yes
 ```  
+**DL370 G5 (hplog -t)**
+```
+ID     TYPE        LOCATION      STATUS    CURRENT  THRESHOLD
+ 1  Basic Sensor I/O Zone        Normal    86F/ 30C 134F/ 57C
+ 2  Basic Sensor CPU (1)         Normal    86F/ 30C 212F/100C
+ 3  Basic Sensor CPU (1)         Normal    86F/ 30C 212F/100C
+ 4  Basic Sensor Processor Zone  Normal    55F/ 13C 104F/ 40C
+ 5  Basic Sensor CPU (2)         Normal   ---F/---C 212F/100C
+ 6  Basic Sensor CPU (2)         Normal   ---F/---C 212F/100C
+```  
+**DL370 G5 (hplog -f)**
+```
+ID     TYPE        LOCATION      STATUS  REDUNDANT FAN SPEED
+ 1  Var. Speed   I/O Zone        Normal     Yes     Normal   ( 20)
+ 2  Var. Speed   Processor Zone  Normal     Yes     Normal   ( 20)
+ 3  Var. Speed   Processor Zone  Normal     Yes     Normal   ( 20)
+ 4  Var. Speed   I/O Zone        Normal     Yes     Normal   ( 20)
+ 5  Var. Speed   Processor Zone  Normal     Yes     Normal   ( 20)
+ 6  Var. Speed   Processor Zone  Normal     Yes     Normal   ( 20)
+```  
+**DL370 G5 (hplog -p)**
+```
+ID     TYPE        LOCATION      STATUS  REDUNDANT
+ 1  Standard     Pwr. Supply Bay Normal     Yes
+ 2  Standard     Pwr. Supply Bay Normal     Yes
+```  
 **DL385 G6 (hplog -t)**
 ```
 ID     TYPE        LOCATION      STATUS    CURRENT  THRESHOLD
