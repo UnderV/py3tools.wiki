@@ -5,8 +5,8 @@ ID     TYPE        LOCATION      STATUS  REDUNDANT FAN SPEED
  1  Var. Speed   System Board    Normal     Yes     Normal   ( 21)  
 ```  
 **Possible values**  
-STATUS -> NORMAL or FAILED  
-SPEEED -> NORMAL, LOW or HIGH  
+STATUS -> Normal, Absent or Failed  
+SPEEED -> Normal, Low or High  
 
 **ML350 G6 (hplog -t)**
 ```
