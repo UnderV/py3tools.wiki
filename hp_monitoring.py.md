@@ -63,6 +63,12 @@ ID     TYPE        LOCATION      STATUS  REDUNDANT FAN SPEED
  5  Basic Fan    System Board    Absent     N/A     Unknown
  6  Basic Fan    System Board    Absent     N/A     Unknown
 ```  
+**DL385 G6 (hplog -p)**
+```
+ID     TYPE        LOCATION      STATUS  REDUNDANT
+ 1  Standard     Pwr. Supply Bay Normal     Yes
+ 2  Standard     Pwr. Supply Bay Normal     Yes
+```  
 **DL380 G4 (hplog -t)**
 ```
 ID     TYPE        LOCATION      STATUS    CURRENT  THRESHOLD
