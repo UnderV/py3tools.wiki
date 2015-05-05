@@ -1,4 +1,40 @@
 Sample outputs:  
+**ML350 G6 (hplog -t)**
+```
+ID     TYPE        LOCATION      STATUS    CURRENT  THRESHOLD
+ 1  Basic Sensor Ambient         Normal    64F/ 18C 107F/ 42C
+ 2  Basic Sensor CPU (1)         Normal   104F/ 40C 179F/ 82C
+ 3  Basic Sensor CPU (2)         Normal   104F/ 40C 179F/ 82C
+ 4  Basic Sensor Memory Board    Normal   107F/ 42C 188F/ 87C
+ 5  Basic Sensor Memory Board    Normal    86F/ 30C 188F/ 87C
+ 6  Basic Sensor Memory Board    Normal    84F/ 29C 188F/ 87C
+ 7  Basic Sensor Memory Board    Normal    84F/ 29C 188F/ 87C
+ 8  Basic Sensor Memory Board    Normal    93F/ 34C 188F/ 87C
+ 9  Basic Sensor Memory Board    Normal    86F/ 30C 188F/ 87C
+10  Basic Sensor Memory Board    Normal    93F/ 34C 188F/ 87C
+11  Basic Sensor Memory Board    Normal   102F/ 39C 188F/ 87C
+12  Basic Sensor I/O Zone        Normal   102F/ 39C 154F/ 68C
+13  Basic Sensor I/O Zone        Normal   100F/ 38C 154F/ 68C
+14  Basic Sensor I/O Zone        Normal    96F/ 36C 154F/ 68C
+15  Basic Sensor I/O Zone        Normal    93F/ 34C 154F/ 68C
+16  Basic Sensor I/O Zone        Normal    89F/ 32C 154F/ 68C
+17  Basic Sensor I/O Zone        Normal    86F/ 30C 154F/ 68C
+18  Basic Sensor I/O Zone        Normal    84F/ 29C 154F/ 68C
+19  Basic Sensor Processor Zone  Normal    80F/ 27C 188F/ 87C
+20  Basic Sensor Memory Board    Normal    86F/ 30C 188F/ 87C
+21  Basic Sensor SCSI Backplane  Normal    95F/ 35C 140F/ 60C
+22  Basic Sensor System Board    Normal   131F/ 55C 230F/110C
+23  Basic Sensor System Board    Normal   100F/ 38C 188F/ 87C
+24  Basic Sensor System Board    Normal   105F/ 41C 188F/ 87C
+```  
+**ML350 G6 (hplog -f)**
+```
+ID     TYPE        LOCATION      STATUS  REDUNDANT FAN SPEED
+ 1  Var. Speed   System Board    Normal     Yes     Normal   ( 21)
+ 2  Var. Speed   System Board    Normal     Yes     Normal   ( 21)
+ 3  Var. Speed   System Board    Normal     Yes     Normal   ( 21)
+ 4  Var. Speed   System Board    Normal     Yes     Normal   ( 21)
+```  
 **DL385 G6 (hplog -t)**
 ```
 ID     TYPE        LOCATION      STATUS    CURRENT  THRESHOLD
