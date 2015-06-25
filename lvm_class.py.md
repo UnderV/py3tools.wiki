@@ -1,5 +1,3 @@
-**Simple way to operate with LVM (all size values are in bytes)** 
-
 # Usage
 ## Simple class instantiation
 ```python
