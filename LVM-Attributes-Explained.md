@@ -1,10 +1,10 @@
 ### Volume Group's attributes (6bit attribute)
-1. Permissions: **(w)**riteable, (r)ead-only  
-2. Resi(z)eable  
-3. E(x)ported  
-4. (p)artial: one or more physical volumes belonging to the volume group are missing from the system  
-5. Allocation policy: (c)ontiguous, c(l)ing, (n)ormal, (a)nywhere, (i)nherited  
-6. (c)lustered  
+1. Permissions: **(w)**riteable, **(r)**ead-only  
+2. Resi**(z)**eable  
+3. E**(x)**ported  
+4. **(p)**artial: one or more physical volumes belonging to the volume group are missing from the system  
+5. Allocation policy: **(c)**ontiguous, c**(l)**ing, **(n)**ormal, **(a)**nywhere, **(i)**nherited  
+6. **(c)**lustered  
 
 ### Logical Volume's attributes (9bit attribute)
 1. Volume type: (m)irrored, (M)irrored  without  initial sync, (o)rigin, (O)rigin  with  merging  snapshot, (r)aid, (R)aid  without  initial  sync, (s)napshot, merging  (S)napshot, (p)vmove, (v)irtual, mirror or raid (i)mage, mirror  or  raid  (I)mage  out-of-sync, mirror (l)og   device, under  (c)onversion, thin (V)olume,
