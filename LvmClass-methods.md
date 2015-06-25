@@ -45,11 +45,19 @@ lvm.lv_exists('volume_group_name', 'logical_volume_name')
 lvm.get_lv_attr('volume_group_name', 'logical_volume_name')
 ```
 **Returns:** Attributes  
-**Sample output (9 byte string)**: -wi-a----
+**Sample output (9 byte string)**: '-wi-a----'
+
+***
+
+<a name="has_lv_snapshot"></a>
+### Get Logical Volume snapshot
+```
+lvm.has_lv_snapshot('volume_group_name', 'logical_volume_name')
+```
+**Returns:** True or False
 
 ***
  
-has_lv_snapshot(self, vg_name, lv_name): # Check if Logical Volume has snapshots  
 is_snapshot(self, vg_name, lv_name): # Check if lv_name is snapshot  
 is_lv_in_use(self, vg_name, lv_name): # Check if Logical Volume/Snapshot in use (for example - it is monted or opened)  
 create_lv(self, vg_name, lv_name, lv_size): # lv_size should be in bytes  
