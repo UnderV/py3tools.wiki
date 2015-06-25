@@ -29,12 +29,23 @@ get_vg_attr('volume_group_name')
 
 # Methods to work with Logical Volume
 <a name="lv_exists"></a>
+
 ### Check if Logical Volume exists
 ```
 lvm.lv_exists('volume_group_name', 'logical_volume_name')
 ```
 **Returns:** True or False
 
+***
+
+get_lv_attr(self, vg_name, lv_name): # Get Logical Volume's attributes  
+has_lv_snapshot(self, vg_name, lv_name): # Check if Logical Volume has snapshots  
+is_snapshot(self, vg_name, lv_name): # Check if lv_name is snapshot  
+is_lv_in_use(self, vg_name, lv_name): # Check if Logical Volume/Snapshot in use (for example - it is monted or opened)  
+create_lv(self, vg_name, lv_name, lv_size): # lv_size should be in bytes  
+create_snapshot(self, vg_name, lv_name, snap_name, snap_size): # snap_size should be in bytes, integer or string  
+delete_snapshot(self, vg_name, lv_name): # lv_name is snapshot name  
+delete_lv(self, vg_name, lv_name): # Delete Logical Volume  
 
 
 All data are kept in 3 arrays of dictionaries (all sizes are in bytes):  
