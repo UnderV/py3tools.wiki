@@ -50,7 +50,7 @@ lvm.get_lv_attr('volume_group_name', 'logical_volume_name')
 ***
 
 <a name="has_lv_snapshot"></a>
-### Get Logical Volume snapshot
+### Check if Logical Volume has snapshot
 ```
 lvm.has_lv_snapshot('volume_group_name', 'logical_volume_name')
 ```
