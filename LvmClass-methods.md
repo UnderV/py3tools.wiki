@@ -5,12 +5,16 @@ lvm.vg_exists('volume_group_name')
 ```
 **Returns:** True or False
 
+***
+
 <a name="get_vg_free_space"></a>
 ### Get Volume Group's free space
 ```
 get_vg_free_space('volume_group_name'):
 ```
 **Returns:** Free space in bytes
+
+***
 
 <a name="get_vg_attr"></a>
 ### Get Volume Group's attributes
