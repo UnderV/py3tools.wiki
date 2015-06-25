@@ -7,12 +7,12 @@ from py3tools.lvm_class import LvmClass
 lvm = LvmClass()
 ```
 
-# Methods to work with Volume Group
+# Volume Group methods
 * [lvm.vg_exists](LvmClass methods#vg_exists) - Check if Logical Volume exists
 * [lvm.get_vg_free_space](LvmClass methods#get_vg_free_space) - Get Volume Group's free space
 * [lvm.get_vg_attr](LvmClass methods#get_vg_attr) - Get Volume Group's attributes
 
-# Methods to work with Logical Volume
+# Logical Volume methods
 * [lvm.lv_exists](LvmClass methods#lv_exists) - Check if Logical Volume exists
 * [lvm.get_lv_attr](LvmClass methods#get_lv_attr) - Get Logical Volume's attributes
 * [lvm.has_lv_snapshot](LvmClass methods#has_lv_snapshot) - Check if Logical Volume has snapshot
