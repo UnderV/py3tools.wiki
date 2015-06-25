@@ -12,13 +12,21 @@ from py3tools.hp_server import *
 
 ## Get Servers Temperature
 ```
-hp_server('temperature')
+temp = hp_server('temperature')
 ```
-**Returns:** Array of dictionaries  
+**Returns 3 variables:** 1. Array of dictionaries, 2. Error message (if success = ''), 3. HP utility return code (if success = 0)
 **Sample output:**
 ```
 [  
 {'threshold-c': '63', 'location': 'Processor Zone', 'current-f': '86', 'current-c': '30', 'type': 'Basic Sensor', 'status': 'Normal', 'threshold-f': '145', 'id': '1'},  
 {'threshold-c': '95', 'location': 'CPU (1)', 'current-f': '73', 'current-c': '23', 'type': 'Basic Sensor', 'status': 'Normal', 'threshold-f': '203', 'id': '2'}  
 ]
+```
+
+**Simple check temperature status of first location:**  
+```
+if temp[0][0]['status'] == 'Normal':
+    print('OK')
+else:
+    print('Not OK')
 ```
