@@ -85,9 +85,32 @@ lvm.create_lv('volume_group_name', 'logical_volume_name', 'logical_volume_size_i
 
 ***
 
-create_snapshot(self, vg_name, lv_name, snap_name, snap_size): # snap_size should be in bytes, integer or string  
-delete_snapshot(self, vg_name, lv_name): # lv_name is snapshot name  
-delete_lv(self, vg_name, lv_name): # Delete Logical Volume  
+<a name="create_snapshot"></a>
+### Create snapshot of Logical Volume
+```
+lvm.create_snapshot('volume_group_name', 'logical_volume_name', 'snapshot_name', 'snapshot_size_in_bytes')
+```
+**Returns:** True or False
+
+***
+
+<a name="delete_snapshot"></a>
+### Delete snapshot of Logical Volume
+```
+lvm.delete_snapshot('volume_group_name', 'snapshot_name')
+```
+**Returns:** True or False
+
+***
+
+<a name="delete_lv"></a>
+### Delete Logical Volume
+```
+lvm.delete_lv('volume_group_name', 'logical_volume_name')
+```
+**Returns:** True or False
+
+***
 
 
 All data are kept in 3 arrays of dictionaries (all sizes are in bytes):  
