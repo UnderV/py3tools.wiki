@@ -14,7 +14,7 @@ lv_exists - Check if Logical Volume exists
 
 # Methods to work with Logical Volume
 
-### Check if Volume Group exists
+<a name="vg_exists" href="Methods#vg_exists">#</a> Check if Volume Group exists
 ```
 lvm.vg_exists('volume_group_name')
 ```
