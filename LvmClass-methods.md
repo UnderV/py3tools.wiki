@@ -57,10 +57,34 @@ lvm.has_lv_snapshot('volume_group_name', 'logical_volume_name')
 **Returns:** True or False
 
 ***
- 
-is_snapshot(self, vg_name, lv_name): # Check if lv_name is snapshot  
-is_lv_in_use(self, vg_name, lv_name): # Check if Logical Volume/Snapshot in use (for example - it is monted or opened)  
-create_lv(self, vg_name, lv_name, lv_size): # lv_size should be in bytes  
+
+<a name="is_snapshot"></a>
+### Check if Logical Volume is snapshot
+```
+lvm.is_snapshot('volume_group_name', 'logical_volume_name')
+```
+**Returns:** True or False
+
+***
+
+<a name="is_lv_in_use"></a>
+### Check if Logical Volume is in use (for example - it is mounted or opened)
+```
+lvm.is_lv_in_use('volume_group_name', 'logical_volume_name')
+```
+**Returns:** True or False
+
+***
+
+<a name="create_lv"></a>
+### Create Logical Volume
+```
+lvm.create_lv('volume_group_name', 'logical_volume_name', 'logical_volume_size_in_bytes')
+```
+**Returns:** True or False
+
+***
+
 create_snapshot(self, vg_name, lv_name, snap_name, snap_size): # snap_size should be in bytes, integer or string  
 delete_snapshot(self, vg_name, lv_name): # lv_name is snapshot name  
 delete_lv(self, vg_name, lv_name): # Delete Logical Volume  
