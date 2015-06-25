@@ -1,5 +1,5 @@
 ### Volume Group's attributes (6bit attribute)
-1. Permissions: (w)riteable, (r)ead-only  
+1. Permissions: **(w)**riteable, (r)ead-only  
 2. Resi(z)eable  
 3. E(x)ported  
 4. (p)artial: one or more physical volumes belonging to the volume group are missing from the system  
