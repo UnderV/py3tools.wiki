@@ -44,7 +44,7 @@ lvm.lv_exists('volume_group_name', 'logical_volume_name')
 ```
 lvm.get_lv_attr('volume_group_name', 'logical_volume_name')
 ```
-**Returns:** Attributes
+**Returns:** Attributes  
 **Sample output (9 byte string)**: -wi-a----
 
 ***
