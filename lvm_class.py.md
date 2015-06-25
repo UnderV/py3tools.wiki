@@ -13,13 +13,13 @@ lvm = LvmClass()
 ```
 lvm.vg_exists('volume_group_name')
 ```
-**Note:** Returns True or False
+**Returns:** True or False
 
 ### Check if Logical Volume exists
 ```
 lvm.lv_exists('volume_group_name', 'logical_volume_name')
 ```
-**Note:** Returns True or False:
+**Returns:** True or False:
 
 
 All data are kept in 3 arrays of dictionaries (all sizes are in bytes):  
