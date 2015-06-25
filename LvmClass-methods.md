@@ -13,7 +13,7 @@ get_vg_free_space('volume_group_name'):
 **Returns:** Free space in bytes
 
 <a name="get_vg_attr"></a>
-### Get Volume Group's free space
+### Get Volume Group's attributes
 ```
 get_vg_attr('volume_group_name')
 ```
