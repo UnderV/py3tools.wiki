@@ -1,5 +1,5 @@
 # Dependencies
-This tool requires some HP packages on server.  
+This tool requires some HP utilities to reach hardware info. 
 Use HP repository: http://downloads.linux.hp.com/downloads/ManagementComponentPack/ubuntu  
 Install 3 packages: **hpacucli**, **hp-health**, **hponcfg**  
 
