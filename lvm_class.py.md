@@ -9,6 +9,11 @@ from py3tools.lvm_class import LvmClass
 lvm = LvmClass()
 ```
 
+### Methods to work with Volume Group
+lv_exists - Check if Logical Volume exists
+
+### Methods to work with Logival Volume
+
 ### Check if Volume Group exists
 ```
 lvm.vg_exists('volume_group_name')
