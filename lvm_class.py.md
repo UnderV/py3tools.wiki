@@ -6,10 +6,14 @@ from py3tools.lvm_class import LvmClass
 lvm = LvmClass()
 print(lvm.vg_exists('vg_name'))
 ```
-  
-* Check if Volume Group exsists:
+
+* Check if Volume Group exists (returns True or False):
 ```
-vg_exists
+lvm.vg_exists('volume_group_name')
+```
+* Check if Logical Volume exsists
+```
+lvm.lv_exists('volume_group_name', 'logical_volume_name')
 ```
 
 All data are kept in 3 arrays of dictionaries (all sizes are in bytes):  
