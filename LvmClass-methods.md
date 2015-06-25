@@ -21,7 +21,8 @@ get_vg_free_space('volume_group_name'):
 ```
 get_vg_attr('volume_group_name')
 ```
-**Returns:** Atributes
+**Returns:** Attributes
+**Sample output**: wz--n-
 
 ***
 
