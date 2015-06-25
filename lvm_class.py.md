@@ -6,6 +6,11 @@ from py3tools.lvm_class import LvmClass
 lvm = LvmClass()
 print(lvm.vg_exists('vg_name'))
 ```
+* Check if Volume Group exsists:
+```
+vg_exists
+```
+
 All data are kept in 3 arrays of dictionaries (all sizes are in bytes):  
 **pv_dict** - contains all data about Physical Volumes on sytem  
 **vg_dict** - contains all data about Volume Groups on sytem  
