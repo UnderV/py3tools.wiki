@@ -1,3 +1,4 @@
+# Methods to work with Volume Group
 <a name="vg_exists"></a>
 ### Check if Volume Group exists
 ```
@@ -26,6 +27,7 @@ get_vg_attr('volume_group_name')
 
 ***
 
+# Methods to work with Logical Volume
 <a name="lv_exists"></a>
 ### Check if Logical Volume exists
 ```
