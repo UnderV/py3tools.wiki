@@ -1,8 +1,9 @@
-# Usage
+# Dependencies
 This tool requires some HP packages on server.  
 Use HP repository: http://downloads.linux.hp.com/downloads/ManagementComponentPack/ubuntu  
 Install 3 packages: **hpacucli**, **hp-health**, **hponcfg**  
 
+# Usage
 ## Simple class instantiation
 ```python
 #!/usr/bin/python3
