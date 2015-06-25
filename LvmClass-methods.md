@@ -23,6 +23,8 @@ get_vg_attr('volume_group_name')
 ```
 **Returns:** Atributes
 
+***
+
 <a name="lv_exists"></a>
 ### Check if Logical Volume exists
 ```
