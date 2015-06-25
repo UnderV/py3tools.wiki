@@ -12,7 +12,7 @@ lvm = LvmClass()
 # Methods to work with Volume Group
 lv_exists - Check if Logical Volume exists
 
-# Methods to work with Logival Volume
+# Methods to work with Logical Volume
 
 ### Check if Volume Group exists
 ```
