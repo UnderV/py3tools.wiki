@@ -24,7 +24,8 @@ get_vg_free_space('volume_group_name'):
 get_vg_attr('volume_group_name')
 ```
 **Returns:** Attributes  
-**Sample output (6 byte string)**: 'wz--n-'
+**Sample output (6 byte string)**: 'wz--n-'  
+**Attribute explanation check: ** [here](LVM Attributes Explained#vg_attr)
 
 ***
 
@@ -45,8 +46,8 @@ lvm.lv_exists('volume_group_name', 'logical_volume_name')
 lvm.get_lv_attr('volume_group_name', 'logical_volume_name')
 ```
 **Returns:** Attributes  
-**Sample output**: '-wi-a----'
-**Attribute explanation check: ** [here](LVM Attributes Explained#vg_attr)
+**Sample output**: '-wi-a----'  
+**Attribute explanation check: ** [here](LVM Attributes Explained#lv_attr)
 
 ***
 
