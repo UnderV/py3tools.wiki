@@ -4,7 +4,7 @@ Use HP repository: http://downloads.linux.hp.com/downloads/ManagementComponentPa
 Install 3 packages: **hpacucli**, **hp-health**, **hponcfg**  
 
 # Usage
-## Simple class instantiation
+## Import functions
 ```python
 #!/usr/bin/python3
 from py3tools.hp_server import *
