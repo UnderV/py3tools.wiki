@@ -10,11 +10,11 @@ print(lvm.vg_exists('vg_name'))
 ```
 
 ## Usage
-1. Check if Volume Group exists (returns True or False):
+Check if Volume Group exists (returns True or False):
 ```
 lvm.vg_exists('volume_group_name')
 ```
-2. Check if Logical Volume exsists
+Check if Logical Volume exists (returns True or False):
 ```
 lvm.lv_exists('volume_group_name', 'logical_volume_name')
 ```
