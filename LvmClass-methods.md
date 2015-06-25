@@ -1,4 +1,4 @@
-<a name="vg_exists" href="LVMMethods#vg_exists">#</a> Check if Volume Group exists
+<a name="vg_exists" href="LVMMethods#vg_exists">Check if Volume Group exists</a>
 ```
 lvm.vg_exists('volume_group_name')
 ```
