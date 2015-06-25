@@ -9,7 +9,7 @@ from py3tools.lvm_class import LvmClass
 lvm = LvmClass()
 ```
 
-## Check if Volume Group exists
+### Check if Volume Group exists
 Returns True or False:
 ```
 lvm.vg_exists('volume_group_name')
