@@ -27,9 +27,9 @@ temp = hp_server('temperature')
 ], '', 0)
 ```
 
-**Simple check temperature status of first location:**  
+**Simple check temperature status of second location:**  
 ```
-if temp[0][0]['status'] == 'Normal':
+if temp[0][1]['status'] == 'Normal':
     print('OK')
 else:
     print('Not OK')
