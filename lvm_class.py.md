@@ -14,7 +14,8 @@ Returns True or False:
 ```
 lvm.vg_exists('volume_group_name')
 ```
-Check if Logical Volume exists (returns True or False):
+### Check if Logical Volume exists
+Returns True or False:
 ```
 lvm.lv_exists('volume_group_name', 'logical_volume_name')
 ```
