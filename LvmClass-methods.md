@@ -1,4 +1,5 @@
 # Methods to work with Volume Group
+
 <a name="vg_exists"></a>
 ### Check if Volume Group exists
 ```
@@ -28,8 +29,8 @@ get_vg_attr('volume_group_name')
 ***
 
 # Methods to work with Logical Volume
-<a name="lv_exists"></a>
 
+<a name="lv_exists"></a>
 ### Check if Logical Volume exists
 ```
 lvm.lv_exists('volume_group_name', 'logical_volume_name')
@@ -38,7 +39,15 @@ lvm.lv_exists('volume_group_name', 'logical_volume_name')
 
 ***
 
-get_lv_attr(self, vg_name, lv_name): # Get Logical Volume's attributes  
+<a name="get_lv_attr"></a>
+### Get Logical Volume's attributes
+```
+lvm.get_lv_attr('volume_group_name', 'logical_volume_name')
+```
+**Returns:** Attributes
+
+***
+ 
 has_lv_snapshot(self, vg_name, lv_name): # Check if Logical Volume has snapshots  
 is_snapshot(self, vg_name, lv_name): # Check if lv_name is snapshot  
 is_lv_in_use(self, vg_name, lv_name): # Check if Logical Volume/Snapshot in use (for example - it is monted or opened)  
