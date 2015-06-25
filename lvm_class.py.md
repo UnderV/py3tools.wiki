@@ -1,6 +1,7 @@
 **Simple way to operate with LVM (all size values are in bytes)** 
 
-## Start 
+# Usage
+## Simple class instantiation
 ```python
 #!/usr/bin/python3
 from py3tools.lvm_class import LvmClass
@@ -8,8 +9,8 @@ from py3tools.lvm_class import LvmClass
 lvm = LvmClass()
 ```
 
-## Usage
-Check if Volume Group exists (returns True or False):
+## Check if Volume Group exists
+Returns True or False:
 ```
 lvm.vg_exists('volume_group_name')
 ```
