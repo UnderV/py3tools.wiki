@@ -25,8 +25,7 @@ get_vg_attr('volume_group_name')
 ```
 **Returns:** Attributes  
 **Sample output (6 byte string)**: 'wz--n-'  
-**Attribute explanation check: **
-[here](LVM Attributes Explained#vg_attr)
+**Attribute explanation check: ** [[here|LVM Attributes Explained#vg_attr]]
 
 ***
 
