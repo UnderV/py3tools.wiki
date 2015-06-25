@@ -13,3 +13,5 @@ lvm = LvmClass()
 * [lvm.get_vg_attr](LvmClass methods#get_vg_attr) - Get Volume Group's attributes
 
 # Methods to work with Logical Volume
+
+
