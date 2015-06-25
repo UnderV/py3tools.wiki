@@ -11,6 +11,7 @@ lvm = LvmClass()
 ### Standard methods
 * [lvm.vg_exists](LvmClass methods#vg_exists) - Check if Logical Volume exists
 * [lvm.get_vg_free_space](LvmClass methods#get_vg_free_space) - Get Volume Group's free space  
+  
 ### Non-Standard methods
 * [lvm.get_vg_attr](LvmClass methods#get_vg_attr) - Get Volume Group's attributes
 
