@@ -5,7 +5,7 @@ from py3tools.lvm_class import LvmClass
 
 lvm = LvmClass()
 print(lvm.vg_exists('vg_name'))
-```
+```  
 
 * Check if Volume Group exsists:
 ```
