@@ -1,16 +1,18 @@
 <a name="vg_exists"></a>
-###Check if Volume Group exists
+### Check if Volume Group exists
 ```
 lvm.vg_exists('volume_group_name')
 ```
 **Returns:** True or False
 
+<a name="lv_exists"></a>
 ### Check if Logical Volume exists
 ```
 lvm.lv_exists('volume_group_name', 'logical_volume_name')
 ```
 **Returns:** True or False
 
+<a name="get_vg_free_space"></a>
 ### Get Volume Group's free space
 ```
 get_vg_free_space(self, vg_name):
