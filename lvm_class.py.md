@@ -19,7 +19,13 @@ lvm.vg_exists('volume_group_name')
 ```
 lvm.lv_exists('volume_group_name', 'logical_volume_name')
 ```
-**Returns:** True or False:
+**Returns:** True or False
+
+### Get Volume Group's free space
+```
+get_vg_free_space(self, vg_name):
+```
+**Returns:** Free space in bytes
 
 
 All data are kept in 3 arrays of dictionaries (all sizes are in bytes):  
