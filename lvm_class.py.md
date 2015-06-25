@@ -10,7 +10,7 @@ lvm = LvmClass()
 ```
 
 # Methods to work with Volume Group
-* [lvm.vg_exists](LVMMethods#vg_exists) lv_exists - Check if Logical Volume exists
+* [lvm.vg_exists](LVMMethods#vg_exists) - Check if Logical Volume exists
 
 # Methods to work with Logical Volume
 
