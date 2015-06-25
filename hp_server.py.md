@@ -18,6 +18,7 @@ temp = hp_server('temperature')
 1. Array of dictionaries  
 2. Error message (if success = '')  
 3. HP utility return code (if success = 0)  
+  
 **Sample output:**
 ```
 [  
