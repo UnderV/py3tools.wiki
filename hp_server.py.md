@@ -9,3 +9,6 @@ from py3tools.hp_server import *
 ```
 hp_server('temperature')
 ```
+**Returns:** Array of dictionaries
+**Sample output:** [{'threshold-c': '63', 'location': 'Processor Zone', 'current-f': '86', 'current-c': '30', 'type': 'Basic Sensor', 'status': 'Normal', 'threshold-f': '145', 'id': '1'}, {'threshold-c': '95', 'location': 'CPU (1)', 'current-f': '73', 'current-c': '23', 'type': 'Basic Sensor', 'status': 'Normal', 'threshold-f': '203', 'id': '2'}]  
+  
