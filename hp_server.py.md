@@ -14,8 +14,8 @@ from py3tools.hp_server import *
 ```
 temp = hp_server('temperature')
 ```
-**Returns 3 variables:**  
-1. Array of dictionaries  
+**Returns tuple with 3 elements:**  
+1. List of dictionaries  
 2. Error message (if success = '')  
 3. HP utility return code (if success = 0)  
   
