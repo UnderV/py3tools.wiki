@@ -16,4 +16,4 @@ except ValueError as err:
 ```
 
 # Methods
-* [hp.has_fan_failed](HpServerClass Methods#has_fan_failed) - Check if any FAN has failed  
+* [hp.has_fan_failed()](HpServerClass Methods#has_fan_failed) - Check if any FAN has failed  
