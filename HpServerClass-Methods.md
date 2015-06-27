@@ -19,7 +19,7 @@ hp.get_average_temp_c()
 <a name="get_average_temp_f"></a>
 ### Get average temperature in Fahrenheit
 ```
-hp.get_average_temp_c()
+hp.get_average_temp_f()
 ```
 **Returns:** Average temperature from all sensors in Fahrenheit
 
