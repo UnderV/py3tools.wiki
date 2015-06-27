@@ -9,3 +9,5 @@ try:
 except ValueError as err:
     print(err.args)
 ```
+
+* [hp.has_fan_failed](HpServerClass Methods#has_fan_failed) - Check if any FAN has failed  
