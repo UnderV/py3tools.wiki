@@ -1,4 +1,4 @@
-# Methods to work with Volume Group
+# Methods to work with Volume Group 
 
 <a name="vg_exists"></a>
 ### Check if Volume Group exists
