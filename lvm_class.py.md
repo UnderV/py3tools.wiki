@@ -4,7 +4,10 @@
 #!/usr/bin/python3
 from py3tools.lvm_class import LvmClass
 
-lvm = LvmClass()
+try:
+    lvm = LvmClass()
+except ValueError as err:
+    print(err.args)
 ```
 
 # Volume Group methods
