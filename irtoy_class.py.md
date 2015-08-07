@@ -9,7 +9,6 @@
 #!/usr/bin/python3
 from py3tools.irtoy_class import IrToy
 import serial
-import time
 
 with serial.Serial('/dev/ttyACM0') as serialDevice:
     # create a new instance of the IrToy class
@@ -21,12 +20,11 @@ with serial.Serial('/dev/ttyACM0') as serialDevice:
     print(irCode)
 ```
   
-## Send data
+## Send data (sample data from Air conditioner remote)
 ```
 #!/usr/bin/python3
 from py3tools.irtoy_class import IrToy
 import serial
-import time
 
 with serial.Serial('/dev/ttyACM0') as serialDevice:
     # create a new instance of the IrToy class
