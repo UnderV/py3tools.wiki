@@ -2,10 +2,10 @@
 ## Simple class instantiation
 ```python
 #!/usr/bin/python3
-from py3tools.lvm_class import LvmClass
+from py3tools.lvm import Lvm
 
 try:
-    lvm = LvmClass()
+    lvm = Lvm
 except ValueError as err:
     print(err.args)
 ```
